@@ -1,0 +1,31 @@
+
+# 17 — AirPlay Receiver
+
+Custom AirPlay receiver for Haier Android TV.
+
+## Project
+
+- App name: 17
+- Package: com.seventeen.airplay
+- Platform: Android TV
+- Target: Android 14
+- Language: Kotlin
+- UI: Jetpack Compose
+
+## Features
+
+- AirPlay device discovery
+- iPhone screen mirroring
+- Video streaming
+- Photo streaming
+- Audio streaming
+- TV remote navigation
+
+## Build
+
+The APK will be built automatically
+using GitHub Actions.
+
+## License
+
+See LICENSE and NOTICE.
